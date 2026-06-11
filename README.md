@@ -37,9 +37,9 @@ Predict whether a passenger survived or died in the Titanic disaster using Machi
 - Google Colab
 
 ## 📂 Files
-- `titanic_ml_prediction.py` - Complete ML code
+- `titanic_ml.py` - Complete ML code
 - `train.csv` - Dataset
 
 ## 🚀 How to Run
 ```bash
-titanic_ml.py
+#titanic_ml.py
