@@ -1,39 +1,36 @@
 # Titanic Survival Prediction - Machine Learning
 
 ## 📌 Project Goal
-Predict whether a passenger survived or died in the Titanic disaster using Machine Learning.
+Predict whether a passenger survived or died using Machine Learning.
 
 ## 📊 Dataset
 - **Source:** Kaggle Titanic Competition
 - **Rows:** 891 passengers
-- **Features:** Pclass, Sex, Age, SibSp, Parch, Fare
 
 ## 🤖 Model Used
-- **Algorithm:** Logistic Regression
-- **Library:** Scikit-learn
+- Logistic Regression
+- Scikit-learn
 
 ## 📈 Model Performance
 - **Accuracy:** 81.01%
-- **Confusion Matrix:**
 
+**Confusion Matrix:**
 |                | Predicted Died | Predicted Survived |
 |----------------|----------------|--------------------|
-| **Actually Died**   | 92             | 13                 |
-| **Actually Survived** | 21             | 53                 |
+| Actually Died   | 92             | 13                 |
+| Actually Survived | 21           | 53                 |
 
 ## 🔍 Features Used
-| Feature | Description |
-|---------|-------------|
-| Pclass | Passenger class (1st, 2nd, 3rd) |
-| Sex | Male / Female |
-| Age | Age in years |
-| SibSp | # of siblings/spouses aboard |
-| Parch | # of parents/children aboard |
-| Fare | Ticket fare |
+- Pclass (Passenger class)
+- Sex (Male/Female)
+- Age
+- SibSp (Siblings/Spouse)
+- Parch (Parents/Children)
+- Fare
 
 ## 🛠️ Tools Used
 - Python (Pandas, NumPy)
-- Scikit-learn (Logistic Regression, train_test_split)
+- Scikit-learn
 - Google Colab
 
 ## 📂 Files
@@ -42,4 +39,4 @@ Predict whether a passenger survived or died in the Titanic disaster using Machi
 
 ## 🚀 How to Run
 ```bash
-#titanic_ml.py
+python titanic_ml.py
