@@ -42,4 +42,4 @@ Predict whether a passenger survived or died in the Titanic disaster using Machi
 
 ## 🚀 How to Run
 ```bash
-python titanic_ml_prediction.py
+titanic_ml.py
